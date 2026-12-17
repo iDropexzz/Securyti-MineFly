@@ -1,0 +1,9 @@
+# Solo los jugadores de esta lista pueden tener OP (nombres o UUIDs).
+# Si esta vacia, NO se quita ningun OP (para no quedarte sin acceso).
+allowed-ops: []
+
+# Cada cuantos ticks se revisan los operadores (20 = 1 segundo)
+check-interval-ticks: 20
+
+# Permitir /opguard add y remove desde dentro del juego (false = solo consola)
+allow-ingame-edit: false
