@@ -1,0 +1,10 @@
+name: OpGuard
+version: ${project.version}
+main: com.example.opguard.OpGuard
+api-version: "1.21"
+load: STARTUP
+description: Quita el OP automaticamente a quien no este en la lista autorizada.
+commands:
+  opguard:
+    description: Administra la lista de operadores autorizados
+    usage: /opguard <list|add|remove|reload>
